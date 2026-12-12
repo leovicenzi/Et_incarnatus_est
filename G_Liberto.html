@@ -4,7 +4,7 @@
 const players=[...document.querySelectorAll('audio')],systems=[...document.querySelectorAll('svg')];
 const marks=notes.map(([v,s,start,end,x,y])=>{
  const mark=document.createElementNS('http://www.w3.org/2000/svg','ellipse');
- for(const [key,value] of Object.entries({cx:x,cy:y,rx:4.9,ry:3.65,fill:['#ffc451','#69d6b3','#72bcff','#e9a4e3'][v],stroke:['#9d5900','#067655','#216aaa','#923884'][v],'fill-opacity':.59,visibility:'hidden'}))mark.setAttribute(key,value);
+ for(const [key,value] of Object.entries({cx:x,cy:y,rx:4.9,ry:3.65,fill:['#ff8fc6','#ffc451','#69d6b3','#72bcff'][v],stroke:['#b0246e','#9d5900','#067655','#216aaa'][v],'fill-opacity':.59,visibility:'hidden'}))mark.setAttribute(key,value);
  systems[s].querySelector('g').append(mark);return mark;
 });
 let selected=4,full=false,frame=0;
